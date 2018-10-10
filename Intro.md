@@ -30,3 +30,5 @@ Mathematics practices especially for machine learning basics. Mathematics is the
 
 ![](https://github.com/reyou/Ggg.Mathematics/blob/master/notes/D%C3%BCzlemdeki%20Noktalar%C4%B1n%20Aras%C4%B1ndaki%20Uzakl%C4%B1k%20Form%C3%BCl%C3%BC.PNG)  
 
+![](https://res.cloudinary.com/foodception/image/upload/v1539199928/Ggg.Github/Ggg.Mathematics/Capture.png)
+
